@@ -210,11 +210,12 @@
   "id": "copa-dieciseisavos",
   "competition": "Copa del Rey",
   "round": "Dieciseisavos",
-  "home": "Por determinar",
+  "home": "Real Zaragoza",
   "away": "FC Barcelona",
   "kickoff": "2026-12-16T21:00:00+01:00",
   "timeTbc": true,
-  "tentative": true
+  "tentative": true,
+  "espnId": "401938080"
  },
  {
   "id": "laliga-j17",
