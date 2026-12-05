@@ -212,9 +212,7 @@
   "round": "Dieciseisavos",
   "home": "Real Zaragoza",
   "away": "FC Barcelona",
-  "kickoff": "2026-12-16T21:00:00+01:00",
-  "timeTbc": true,
-  "tentative": true,
+  "kickoff": "2026-12-15T20:00:00.000Z",
   "espnId": "401938080"
  },
  {
@@ -232,9 +230,7 @@
   "round": "Jornada 18",
   "home": "Espanyol",
   "away": "FC Barcelona",
-  "kickoff": "2027-01-03T21:00:00+01:00",
-  "timeTbc": true,
-  "tentative": true,
+  "kickoff": "2027-01-02T20:00:00.000Z",
   "espnId": "401882754"
  },
  {
