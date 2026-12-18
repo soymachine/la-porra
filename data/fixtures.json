@@ -237,11 +237,12 @@
   "id": "copa-octavos",
   "competition": "Copa del Rey",
   "round": "Octavos",
-  "home": "Por determinar",
+  "home": "Sporting Gijón",
   "away": "FC Barcelona",
   "kickoff": "2027-01-06T21:00:00+01:00",
   "timeTbc": true,
-  "tentative": true
+  "tentative": true,
+  "espnId": "401945504"
  },
  {
   "id": "laliga-j19",
